@@ -1,0 +1,108 @@
+:root{
+	--bg-dark: #0f1724;
+	--bg-soft: #0b1220;
+	--primary: #3b82f6; /* blue */
+	--accent: #06b6d4; /* teal/cyan */
+	--muted: #94a3b8;
+	--card: #0b1220;
+	--glass: rgba(255,255,255,0.04);
+}
+
+html,body{
+	height:100%;
+}
+
+body{
+	font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+	background: linear-gradient(180deg, #020617 0%, #071428 60%);
+	color: #e6eef8;
+	-webkit-font-smoothing:antialiased;
+	-moz-osx-font-smoothing:grayscale;
+}
+
+/* Navbar tweaks */
+.navbar-brand span{ color: var(--primary); }
+.navbar-dark .navbar-nav .nav-link{ color: rgba(230,238,248,0.9); }
+.navbar-dark .navbar-nav .nav-link:hover{ color: var(--primary); }
+
+/* Hero */
+.hero-section{
+	padding-top:6rem;
+	padding-bottom:6rem;
+	background: linear-gradient(120deg, rgba(11,17,32,0.55), rgba(3,7,12,0.15));
+}
+.hero-content h1{ color: #f8fafc; }
+.hero-content h4{ color: var(--accent); }
+.hero-content .lead{ color: var(--muted); }
+
+/* Buttons */
+.btn-primary{ background: linear-gradient(90deg,var(--primary),#60a5fa); border: none; }
+.btn-outline-primary{ border-color: rgba(59,130,246,0.18); color: #dbeafe; }
+.btn.popinss{ background: transparent; border: 1px solid rgba(255,255,255,0.08); color: #dbeafe; padding: 0.6rem 1.05rem; }
+
+/* Profile image sizing and wrapper */
+.profile-image-wrapper{ max-width: 320px; width: 100%; display:flex; justify-content:center; }
+.profile-image{ width:100%; height:auto; max-width:320px; max-height:370px; object-fit:cover; border:6px solid rgba(255,255,255,0.04); }
+
+@media (max-width: 992px){
+	.profile-image-wrapper{ max-width:260px; }
+	.profile-image{ max-width:260px; max-height:260px; }
+}
+@media (max-width: 576px){
+	.hero-section{ padding-top:3rem; padding-bottom:3rem; }
+	.profile-image-wrapper{ max-width:220px; }
+	.profile-image{ max-width:220px; max-height:210px; }
+}
+
+/* About & project images: crop About image with wrapper */
+.about-img-wrapper{ max-width:240px; width:100%; height:300px; overflow:hidden; border-radius:12px; display:block; }
+.about-img-wrapper img, .about-img{ width:100%; height:100%; object-fit:cover; display:block; }
+section#skills img{ max-width:100%; height:fit-content; object-fit:cover; border-radius: 12px; }
+.about-img-wrapper shadow-lg5{
+	height: 20px;
+}
+
+@media (min-width:992px){
+	.about-img-wrapper{ max-width:260px; height:260px; }
+}
+
+/* Section headings */
+h1{ font-weight:700; letter-spacing: -0.3px; }
+
+/* Skills section (dark) */
+#skills{ background: linear-gradient(180deg,#051428 0%, #071a2a 100%); }
+#skills h1{ color: #e6eef8; }
+.skills-container .skill-item h6{ color: #e6eef8; }
+.progress{ height: 10px; background: rgba(255,255,255,0.05); }
+.progress-bar{ box-shadow: none; }
+
+
+/* Cards */
+.card{ background: rgba(255,255,255,0.02); }
+.card .card-title{ color:#e6eef8 }
+.card .card-text{ color: rgba(230,238,248,0.8); }
+
+/* Contact form */
+#contact{ background: linear-gradient(180deg, rgba(3,7,12,0.0) 0%, rgba(3,7,12,0.0) 100%); }
+.card.bg-dark{ background: linear-gradient(180deg, rgba(3,7,12,0.65), rgba(3,7,12,0.6)); }
+
+/* Footer */
+footer#footer{ background: linear-gradient(180deg,#04101b,#071218); }
+.hover-primary:hover{ color: var(--primary) !important; }
+
+/* Utility */
+.text-muted{ color: rgba(66, 138, 226, 0.7) !important; }
+/* Ensure muted text is visible on light backgrounds (e.g., section#about uses bg-light) */
+.bg-light .text-muted, section#about .text-muted{ color: #b1cfe9 !important; }
+.fw-semibold{ font-weight:600; }
+
+/* Small visual polish */
+.shadow-lg{ box-shadow: 0 8px 30px rgba(2,6,23,0.6) !important; }
+.rounded-circle{ overflow:hidden; }
+
+/* make sure links don't unexpectedly wrap in nav */
+.navbar-nav .nav-link{ white-space:nowrap; }
+
+/* Reduce image file size display on cards */
+.card img{ max-height:220px; object-fit:cover; }
+
