@@ -41,7 +41,7 @@
                         <h1 class="display-4 fw-bold text-white mb-3">Emmy Cosmos</h1>
                         <h4 class="text-primary mb-4">Fullstack Web Developer</h4>
                         <div class="d-flex gap-3">
-                        <a href="{% static '/pdf/resume.pdf' %}" target="_blank">
+                        <a href="{% static 'pdf/resume.pdf' %}" target="_blank">
                                 <button class="btn popinss"> Resume</button>
                             </a>
                             <a href="#contact" class="btn btn-outline-primary btn-lg">Let's Talk</a>
@@ -61,15 +61,10 @@
     <section id="about" class="py-5 bg-light">
         <div class="container">
             <h1 class="text-center fw-bold mb-5 text-dark">About Me</h1>
-            <div class="row align-items-center">
-                <div class="col-lg-6 col-md-12 mb-4 mb-lg-0 d-flex justify-content-center">
-                    <div class="about-img-wrapper shadow-lg">
-                        <img src="{% static 'images/Outdoor professional with laptop beside SUV2.png' %}" alt="Emmy Cosmos" class="about-img">
-                    </div>
-                </div>
-                <div class="col-lg-6 col-md-12">
-                    <div class="about-content">
-                        <h2 class="fw-bold mb-3 text-dark">Emmy Cosmos</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8 col-md-10">
+                    <div class="about-content text-center">
+                        
                         <p class="lead text-muted mb-4">
                             I'm a passionate Software Engineer with expertise in web development, Java, and database management. 
                             I love creating elegant solutions to complex problems and building user-friendly applications.
@@ -147,6 +142,9 @@
                             <div class="progress" role="progressbar" aria-label="MySQL" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
                                 <div class="progress-bar bg-danger" style="width: 90%"></div>
                             </div>
+                            <a href="{% static 'pdf/ai1.pdf' %}" target="_blank">
+                                <button class="btn popinss">click to view certificates</button>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -162,7 +160,7 @@
                 <div class="col-lg-4 col-md-6">
                     <div class="card shadow-sm h-100 border-0">
                         <div class="card-body">
-                            <h5 class="card-title fw-bold">Amazon Clone</h5>
+                            <h5 class="card-title fw-bold">Amazon Webapp</h5>
                             <p class="card-text">
                                 A full-featured e-commerce platform built with HTML, CSS, JavaScript, and MySQL backend.
                                 Features include product listing, shopping cart, and user authentication.
@@ -186,6 +184,24 @@
                             <p class="card-text">
                                 A responsive portfolio website showcasing my projects and skills.
                                 Built with Bootstrap, HTML, CSS, and Django for backend processing.
+                            </p>
+                            <div class="d-flex gap-2">
+                                <a href="" target="_blank" class="btn btn-sm btn-primary">
+                                    <i class="fab fa-github"></i> GitHub
+                                </a>
+                                <a href="" target="_blank" class="btn btn-sm btn-outline-primary">
+                                    <i class="fas fa-external-link-alt"></i> Live
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+<div class="col-lg-4 col-md-6">
+                    <div class="card shadow-sm h-100 border-0">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">School Managemaent Website</h5>
+                            <p class="card-text">
+                                A website that manage the affair of the school, making it easy for students to check their results online, and making result automation easy for teachers
                             </p>
                             <div class="d-flex gap-2">
                                 <a href="" target="_blank" class="btn btn-sm btn-primary">
